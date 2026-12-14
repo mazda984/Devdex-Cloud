@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr" w-tid="1">
+<head w-tid="3">
+  
+
+<link rel="stylesheet" href="https://api.websim.com/fonts.css?v=7f3fe280f32475149ca3b0b5155fc28c761b550f">
+<style class="websim-injected websim-ios-mobile-fix">
+/* iOS zoom prevention and overscroll behavior - injected by WebSim */
+html, body {
+  touch-action: pan-x pan-y;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior: none;
+  overscroll-behavior-y: none;
+}
+input, textarea, select {
+  font-size: max(1rem, 16px) !important;
+}
+</style>
+<script class="websim-injected">__WEBSIM_DATA__={"home":false,"hostOrigin":"https://websim.com","apiOrigin":"https://api.websim.com","isTopLevelFrame":false,"project_id":"kndstpoqjxqqvu07o58r","preview":true,"activityCaptureMode":"on","route":{"type":"project","id":"kndstpoqjxqqvu07o58r"},"baseUrl":"https://websim.com/p/kndstpoqjxqqvu07o58r"}</script>
+<script class="websim-injected" src="https://api.websim.com/dist/index.js?v=7f3fe280f32475149ca3b0b5155fc28c761b550f"></script>
+<meta charset="utf-8" w-tid="5"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1" w-tid="7"/>
+  <meta name="theme-color" content="#f7f8fa" w-tid="9"/>
+  <title w-tid="11">Devdex Cloud</title>
+  <link rel="stylesheet" href="style.css" w-tid="13"/>
+  <script type="module" src="app.js" w-tid="15"></script>
+</head>
+<body w-tid="17">
+  <div class="app-shell" w-tid="19">
+    <header class="topbar" w-tid="21">
+      <a class="brand" href="#" aria-label="Devdex Cloud ana sayfa" w-tid="23"><span class="brand-mark" aria-hidden="true" w-tid="25"><span class="storage-stack" w-tid="27"><b w-tid="29"></b><b w-tid="31"></b><b w-tid="33"></b></span></span><span w-tid="35">Devdex Cloud</span></a>
+      <label class="search" w-tid="37"><span aria-hidden="true" w-tid="39">⌕</span><input id="searchInput" type="search" placeholder="Dosyalarınızda arayın" aria-label="Dosyalarda ara" w-tid="41"/><kbd w-tid="43">⌘ K</kbd></label>
+      <div class="top-actions" w-tid="45"><button class="avatar" aria-label="Profil" w-tid="47">Y</button></div>
+    </header>
+    <div class="layout" w-tid="49">
+      <aside class="sidebar" w-tid="51">
+        <button class="new-button" id="newButton" w-tid="53"><span w-tid="55">＋</span> Yeni</button>
+        <nav class="nav-list" aria-label="Ana menü" w-tid="57">
+          <button class="nav-item active" id="allFiles" w-tid="59"><span class="nav-icon" w-tid="61">▦</span> Dosyalarım</button>
+        </nav>
+        <div class="side-bottom" w-tid="63">
+          <div class="storage-heading" w-tid="65"><span w-tid="67">Bu cihazdaki alan</span><span id="storagePercent" w-tid="69">0%</span></div>
+          <div class="storage-track" w-tid="71"><div id="storageFill" w-tid="73"></div></div>
+          <p id="storageText" w-tid="75">Henüz dosya eklenmedi</p>
+        </div>
+      </aside>
+      <main class="main-content" w-tid="77">
+        <div class="content-top" w-tid="79"><div class="breadcrumbs" id="breadcrumbs" w-tid="81"></div><div class="view-label" w-tid="83">▦ <span w-tid="85">Dosyalar</span></div></div>
+        <section class="welcome-row" w-tid="87"><div w-tid="89"><h1 id="pageTitle" w-tid="91">Dosyalarım</h1><p id="itemCount" w-tid="93">Dosyalarınız bu cihazda güvende.</p></div><div class="toolbar" w-tid="95"><button class="quiet-button" id="sortButton" w-tid="97">⇅ <span w-tid="99">Adı</span></button><button class="upload-button" id="uploadButton" w-tid="101"><span w-tid="103">↑</span> Dosya yükle</button></div></section>
+        <section id="dropZone" class="drop-zone" aria-label="Dosya yükleme alanı" w-tid="105">
+          <div id="emptyState" class="empty-state" w-tid="107"><div class="empty-art" w-tid="109"><span class="folder-back" w-tid="111"></span><span class="folder-front" w-tid="113"></span><span class="sparkle" w-tid="115">✦</span></div><h2 w-tid="117">Burada henüz bir şey yok</h2><p w-tid="119">Dosyaları buraya sürükleyin ya da yükleyerek başlayın.</p><button class="outline-button" id="emptyUpload" w-tid="121">Dosya seç</button></div>
+          <div id="fileArea" class="file-area" hidden w-tid="123">
+            <div class="section-label" id="folderSectionLabel" w-tid="125">Klasörler</div><div id="folderGrid" class="folder-grid" w-tid="127"></div>
+            <div class="section-label file-label" id="fileSectionLabel" w-tid="129">Dosyalar</div><div id="fileGrid" class="file-grid" w-tid="131"></div>
+          </div>
+          <div id="dropHint" class="drop-hint" hidden w-tid="133"><div w-tid="135">＋</div><strong w-tid="137">Yüklemek için bırakın</strong></div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <input id="fileInput" type="file" multiple hidden w-tid="139"/>
+  <div class="toast" id="toast" role="status" aria-live="polite" w-tid="141"></div>
+  <div class="modal-backdrop" id="folderModal" hidden w-tid="143"><form class="modal" id="folderForm" w-tid="145"><button type="button" class="modal-close" id="closeModal" aria-label="Kapat" w-tid="147">×</button><div class="modal-icon" w-tid="149">▰</div><h2 w-tid="151">Yeni klasör</h2><p w-tid="153">Bu klasör yalnızca bu cihazda oluşturulur.</p><label for="folderName" w-tid="155">Klasör adı</label><input id="folderName" maxlength="60" placeholder="Örn. Fotoğraflar" required w-tid="157"/><div class="modal-actions" w-tid="159"><button type="button" class="cancel-button" id="cancelModal" w-tid="161">Vazgeç</button><button type="submit" class="upload-button" w-tid="163">Oluştur</button></div></form></div>
+</body>
+</html>
